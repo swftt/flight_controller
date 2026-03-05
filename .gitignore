@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+
+# Compiler artifacts
+*.o
+*.d
+*.su
+*.cyclo
+
+# CubeIDE project files
+.metadata/
+.settings/
+*.launch
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
